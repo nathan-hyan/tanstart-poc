@@ -4,8 +4,13 @@ import { CMS_NAME, HOME_OG_IMAGE_URL } from "@/lib/constants";
 import cn from "classnames";
 import { ThemeSwitcher } from "./_components/theme-switcher";
 
-import "./globals.css";
-import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
+import appCss from "./globals.css?url";
+import {
+  createRootRoute,
+  HeadContent,
+  Outlet,
+  Scripts,
+} from "@tanstack/react-router";
 
 // const inter = Inter({ subsets: ["latin"] });
 
@@ -23,6 +28,12 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "TanStack Start Blog Example" },
+    ],
+    links: [
+      {
+        rel: "stylesheet",
+        href: appCss,
+      },
     ],
     component: RootLayout,
   }),

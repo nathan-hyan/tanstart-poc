@@ -16,9 +16,9 @@ function Home() {
 
   return (
     <main>
-      <h1>There it is!</h1>
-      {/* <Container>
-        <Intro />
+      <Container>
+        <h1>There it is!</h1>
+        {/*   <Intro />
         <HeroPost
           title={heroPost.title}
           coverImage={heroPost.coverImage}
@@ -27,8 +27,8 @@ function Home() {
           slug={heroPost.slug}
           excerpt={heroPost.excerpt}
         />
-        {morePosts.length > 0 && <MoreStories posts={morePosts} />}
-      </Container> */}
+        {morePosts.length > 0 && <MoreStories posts={morePosts} />}*/}
+      </Container>
     </main>
   );
 }
