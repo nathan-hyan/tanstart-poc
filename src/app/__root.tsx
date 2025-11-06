@@ -23,6 +23,7 @@ import {
 // };
 
 export const Route = createRootRoute({
+  component: RootLayout,
   head: () => ({
     meta: [
       { charSet: "utf-8" },
@@ -35,7 +36,6 @@ export const Route = createRootRoute({
         href: appCss,
       },
     ],
-    component: RootLayout,
   }),
 });
 
